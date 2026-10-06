@@ -1,3 +1,10 @@
+/* FUENTE */
+
+@font-face {
+    font-family: "miFuente";
+    src: url("../assets/fuentes/miFuente.otf");    
+}
+
 /* VARIABLES */
 
 :root {
@@ -46,7 +53,8 @@ body {
     overflow: hidden;
     color: var(--color-texto);
     background: var(--color-fondo);
-    font-family: "Inter", Arial, sans-serif;
+    /* font-family: "Inter", Arial, sans-serif; */
+    font-family: "miFuente";
 }
 
 button,
